@@ -496,6 +496,7 @@ const D=[
 {id:402,name:"永誓之握",cat:"手套",type:"散件",attr:"帅气",rare:"闪耀",designer:"莉莉斯",t1:"废墟",t2:"幻想",bs:128},
 {id:403,name:"万物流转",cat:"手套",type:"服饰",attr:"帅气",rare:"闪耀",designer:"夜宵",t1:"幻想",t2:"时尚",bs:118},
 {id:3272,name:"至诚守护",cat:"手套",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:108},
+{id:3274,name:"岁月守望",cat:"手套",type:"原型",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:98},
 // --- 手持物 ---
 {id:404,name:"圣临史诗",cat:"手持物",type:"重构",attr:"帅气",rare:"闪耀",designer:"李尔里德",t1:"幻想",t2:"时尚",bs:162,sc:"右手"},
 {id:405,name:"洞烛照幽",cat:"手持物",type:"复苏",attr:"帅气",rare:"闪耀",designer:"圣纯后",t1:"幻想",t2:"时尚",bs:161,sc:"左手"},
@@ -540,7 +541,7 @@ const D=[
 {id:440,name:"流辉筑梦",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"赫斯提亚",t1:"户外",t2:"时尚",bs:129,sc:"右手"},
 {id:441,name:"信仰长剑",cat:"手持物",type:"原型",attr:"帅气",rare:"闪耀",designer:"墨丘利",t1:"制服",t2:"礼服",bs:129,sc:"右手"},
 {id:3196,name:"月露花誓",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"暖暖",t1:"妮妮尔",t2:"幻想",bs:128,sc:"双手"},
-{id:3272,name:"王室权杖",cat:"手持物",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:100,sc:"右手"},
+{id:3273,name:"王室权杖",cat:"手持物",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:100,sc:"右手"},
 {id:442,name:"秘术反应",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"叶维冬",t1:"妮妮尔",t2:"幻想",bs:0,sc:"右手"},
 // --- 面饰 ---
 {id:3124,name:"半面玉寒",cat:"面饰",type:"心绽",attr:"帅气",rare:"闪耀",designer:"顾贞姝",t1:"云端",t2:"幻想",bs:213,sc:"眼部"},
