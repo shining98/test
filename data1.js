@@ -137,6 +137,8 @@ const D=[
 {id:122,name:"雾林冷烟",cat:"外套",type:"散件",attr:"帅气",rare:"闪耀",designer:"洛昂",t1:"保暖",t2:"户外",bs:215},
 {id:123,name:"时之残响",cat:"外套",type:"服饰",attr:"帅气",rare:"闪耀",designer:"夜宵",t1:"幻想",t2:"时尚",bs:209},
 {id:533,name:"破浪领航",cat:"外套",type:"散件",attr:"帅气",rare:"非凡",designer:"爱衣",t1:"云端",t2:"居家",bs:171},
+{id:3263,name:"王子与金穹殿",cat:"外套",type:"重构",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:188},
+{id:3264,name:"王子与荆棘路",cat:"外套",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:173},
 // --- 上衣(含重构) ---
 {id:3134,name:"琼枝裁云",cat:"上衣",type:"复苏",attr:"帅气",rare:"闪耀",designer:"顾贞姝",t1:"云端",t2:"幻想",bs:561},
 {id:3135,name:"琼枝裁云·观心",cat:"上衣",type:"复苏",attr:"帅气",rare:"闪耀",designer:"顾贞姝",t1:"云端",t2:"幻想",bs:561},
@@ -207,6 +209,12 @@ const D=[
 {id:171,name:"深渊寒梦",cat:"袜子",type:"原型",attr:"帅气",rare:"闪耀",designer:"尤妮金娜",t1:"保暖",t2:"户外",bs:132},
 {id:172,name:"暗星十字",cat:"袜子",type:"原型",attr:"帅气",rare:"闪耀",designer:"莉莉斯",t1:"时尚",t2:"幻想",bs:131},
 {id:173,name:"禄禄岁华尽",cat:"袜子",type:"原型",attr:"帅气",rare:"闪耀",designer:"凌吾",t1:"云端",t2:"幻想",bs:130},
+{id:3265,name:"虔诚信念",cat:"袜子",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:102},
+{id:3266,name:"回忆深处",cat:"袜子",type:"复苏",attr:"帅气",rare:"非凡",designer:"海",t1:"妮妮尔",t2:"休闲",bs:101},
+{id:3267,name:"悉悉松风",cat:"袜子",type:"服饰",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"幻想",t2:"妮妮尔",bs:97},
+{id:3268,name:"洁白誓约",cat:"袜子",type:"原型",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:93},
+{id:3269,name:"梦境深处",cat:"袜子",type:"原型",attr:"帅气",rare:"非凡",designer:"海",t1:"妮妮尔",t2:"休闲",bs:92},
+
 // --- 鞋子 ---
 {id:174,name:"自在身",cat:"鞋子",type:"心绽",attr:"帅气",rare:"闪耀",designer:"涂山无忧",t1:"知性",t2:"浪漫",bs:305},
 {id:175,name:"杳然漫旅",cat:"鞋子",type:"复苏",attr:"帅气",rare:"闪耀",designer:"暖暖",t1:"礼服",t2:"浪漫",bs:278},
@@ -256,6 +264,7 @@ const D=[
 {id:215,name:"粉格跃动",cat:"鞋子",type:"散件",attr:"帅气",rare:"闪耀",designer:"佑果",t1:"简约",t2:"时尚",bs:221},
 {id:216,name:"迷境徘徊",cat:"鞋子",type:"原型",attr:"帅气",rare:"闪耀",designer:"李尔里德",t1:"幻想",t2:"时尚",bs:216},
 {id:217,name:"沉寂之歌",cat:"鞋子",type:"服饰",attr:"帅气",rare:"闪耀",designer:"夜宵",t1:"幻想",t2:"时尚",bs:197},
+{id:3270,name:"时光印迹",cat:"鞋子",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:174},
 // --- 发饰 ---
 {id:218,name:"幽衷颤然",cat:"发饰",type:"复苏",attr:"帅气",rare:"闪耀",designer:"伊凡琴",t1:"幻想",t2:"浪漫",bs:162},
 {id:219,name:"星夜曙光",cat:"发饰",type:"重构",attr:"帅气",rare:"闪耀",designer:"微光",t1:"幻想",t2:"清凉",bs:161},
@@ -363,6 +372,7 @@ const D=[
 {id:296,name:"深渊薄雾",cat:"帽子",type:"原型",attr:"帅气",rare:"闪耀",designer:"莉莉斯",t1:"时尚",t2:"幻想",bs:128},
 {id:297,name:"日升月落",cat:"帽子",type:"服饰",attr:"帅气",rare:"闪耀",designer:"夜宵",t1:"幻想",t2:"时尚",bs:125},
 {id:298,name:"魔法集会",cat:"帽子",type:"散件",attr:"帅气",rare:"闪耀",designer:"叶苏夏",t1:"幻想",t2:"浪漫",bs:122},
+{id:3271,name:"荣耀冠冕",cat:"帽子",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:101},
 // --- 耳饰 ---
 {id:299,name:"如烁流光",cat:"耳饰",type:"复苏",attr:"帅气",rare:"闪耀",designer:"暖暖",t1:"礼服",t2:"浪漫",bs:160},
 {id:300,name:"但聆海音",cat:"耳饰",type:"复苏",attr:"帅气",rare:"闪耀",designer:"羽焱",t1:"幻想",t2:"云端",bs:160},
@@ -485,6 +495,7 @@ const D=[
 {id:401,name:"暗羽吟唱",cat:"手套",type:"原型",attr:"帅气",rare:"闪耀",designer:"莉莉斯",t1:"时尚",t2:"幻想",bs:129},
 {id:402,name:"永誓之握",cat:"手套",type:"散件",attr:"帅气",rare:"闪耀",designer:"莉莉斯",t1:"废墟",t2:"幻想",bs:128},
 {id:403,name:"万物流转",cat:"手套",type:"服饰",attr:"帅气",rare:"闪耀",designer:"夜宵",t1:"幻想",t2:"时尚",bs:118},
+{id:3272,name:"至诚守护",cat:"手套",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:108},
 // --- 手持物 ---
 {id:404,name:"圣临史诗",cat:"手持物",type:"重构",attr:"帅气",rare:"闪耀",designer:"李尔里德",t1:"幻想",t2:"时尚",bs:162,sc:"右手"},
 {id:405,name:"洞烛照幽",cat:"手持物",type:"复苏",attr:"帅气",rare:"闪耀",designer:"圣纯后",t1:"幻想",t2:"时尚",bs:161,sc:"左手"},
@@ -529,6 +540,7 @@ const D=[
 {id:440,name:"流辉筑梦",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"赫斯提亚",t1:"户外",t2:"时尚",bs:129,sc:"右手"},
 {id:441,name:"信仰长剑",cat:"手持物",type:"原型",attr:"帅气",rare:"闪耀",designer:"墨丘利",t1:"制服",t2:"礼服",bs:129,sc:"右手"},
 {id:3196,name:"月露花誓",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"暖暖",t1:"妮妮尔",t2:"幻想",bs:128,sc:"双手"},
+{id:3272,name:"王室权杖",cat:"手持物",type:"复苏",attr:"帅气",rare:"非凡",designer:"洛昂",t1:"妮妮尔",t2:"制服",bs:100,sc:"右手"},
 {id:442,name:"秘术反应",cat:"手持物",type:"散件",attr:"帅气",rare:"闪耀",designer:"叶维冬",t1:"妮妮尔",t2:"幻想",bs:0,sc:"右手"},
 // --- 面饰 ---
 {id:3124,name:"半面玉寒",cat:"面饰",type:"心绽",attr:"帅气",rare:"闪耀",designer:"顾贞姝",t1:"云端",t2:"幻想",bs:213,sc:"眼部"},
