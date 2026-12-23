@@ -52,7 +52,7 @@ function calcCarddp(card, recovery, gallery) {
   for(var i=0;i<5;i++){if(sv[i]>maxVal){maxVal=sv[i];maxIdx=i;}}
   var topC, othC;
   if(card.rarity==="非凡"){topC=5451+9816;othC=2725;}else{topC=13104+7268;othC=3634;}
-  if(card.name==="谕"){topC=13104+10948;othC=5474;}
+  if(Array.isArray(card.shadow)&&card.shadow.length>5&&card.shadow[5]!==undefined){topC=13104+10948;othC=5474;} /* 影六数据卡：shadow 含第6元素 */
   var rec=recovery?0.15:0;
   var tM=1+rec+gallery*0.02;
   var oM=1+gallery*0.02;
@@ -200,6 +200,7 @@ var cardData = [
   {"id":101,"rarity":"非凡","style":"甜美","designer":"海哲","name":"布恩的礼物","skill":"额外闪瞬","collection":"绮想夜","shadow":[0.04,0.08,0.12,0.16,0.2],"passive":["裙","鞋","饰"],"styles":{"典雅":162,"清新":162,"甜美":392,"性感":191,"帅气":191},"heartSkill":[0,0,0,0,0],"shadowFlashMoment":[0,0,0,0,0],"extraFlash":1},
   {"id":102,"rarity":"非凡","style":"性感","designer":"叶索","name":"贝茨的庄园","skill":"闪瞬提升","collection":"钢铁之心","shadow":[0.15,0.175,0.2,0.225,0.25],"passive":["裙","鞋","饰"],"styles":{"典雅":186,"清新":154,"甜美":154,"性感":396,"帅气":186},"heartSkill":[0,0,0,0,0],"shadowFlashMoment":[0.45,0.525,0.6,0.675,0.75],"extraFlash":0},
   {"id":103,"rarity":"非凡","style":"帅气","designer":"仙希","name":"莉切的舞裙","skill":"额外闪瞬","collection":"绮想夜","shadow":[0.04,0.08,0.12,0.16,0.2],"passive":["裙","头","鞋"],"styles":{"典雅":203,"清新":203,"甜美":145,"性感":145,"帅气":383},"heartSkill":[0,0,0,0,0],"shadowFlashMoment":[0,0,0,0,0],"extraFlash":1},
+  {"id":104,"rarity":"闪·影","style":"典雅","designer":"灰灰草","name":"迷梦的帷幕","skill":"部件得分⑩","collection":"镜中圆舞","shadow":[0.68,0.78,0.88,0.98,1.08],"passive":["裙","头","鞋"],"styles":{"典雅":640,"清新":251,"甜美":251,"性感":199,"帅气":199},"heartSkill":[0,0,0,0,0],"shadowFlashMoment":[0,0,0,0,0],"extraFlash":0},
   
 ];
 
@@ -256,6 +257,7 @@ var reconstructData = [
   { id:47, rarity:"闪耀", attribute:"典雅", name:"览四时风月",                       bonusType:"竞技光芒", baseScore:1207 },
   { id:48, rarity:"闪耀", attribute:"甜美", name:"苍峦渡春归",                           bonusType:"竞技光芒", baseScore:1195 },
   { id:49, rarity:"闪耀", attribute:"帅气", name:"寂海之箴",                       bonusType:"竞技光芒", baseScore:1056 },
+ { id:50, rarity:"闪耀", attribute:"清新", name:"心弦共鸣时",                       bonusType:"竞技光芒", baseScore:1195 },
 ];
 
 // ============ 通用函数 ============
@@ -263,10 +265,10 @@ function getBonusValue(id, level) { return (id <= 33) ? level * 30 : level * 60;
 
 var flashLevels      = [1, 16, 32, 48, 60, 80];
 var flashTable_1_33  = [0.02, 0.04, 0.06, 0.08, 0.1, 0.12];
-var flashTable_34_49 = [0.04, 0.08, 0.12, 0.16, 0.2, 0.24];
+var flashTable_34_50 = [0.04, 0.08, 0.12, 0.16, 0.2, 0.24];
 
 function getFlashBonus(id, level) {
-  var table = (id <= 33) ? flashTable_1_33 : flashTable_34_49;
+  var table = (id <= 33) ? flashTable_1_33 : flashTable_34_50;
   var result = 0;
   for (var i = 0; i < flashLevels.length; i++) {
     if (level >= flashLevels[i]) result = table[i];
